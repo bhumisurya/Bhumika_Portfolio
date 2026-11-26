@@ -55,7 +55,7 @@ export const projectsData: Project[] = [
       "Edge-optimized deployment using ONNX Runtime for ultra-low latency inference on local devices (Proposed)",
       "Integration with live adaptive tutoring systems to dynamically adjust pedagogical pace based on real-time load (Proposed)"
     ],
-    githubUrl: "https://github.com/bhumisurya/Towards-Responsible-AI-Quantifying-Cognitive-Load-in-Human-AI-Collaboration-Bhumi",
+    githubUrl: "https://github.com/bhumisurya/-Towards-Responsible-AI-Quantifying-Cognitive-Load-in-Human-AI-Collaboration",
     architectureDiagram: {
       type: "cognitive",
       steps: [
@@ -209,7 +209,7 @@ export const projectsData: Project[] = [
       "Containerization with Docker and deployment onto cloud container runtimes with health check probes (Proposed)",
       "Time-series expansion utilizing LSTM / Prophet models for 7-day trend projections (Proposed)"
     ],
-    githubUrl: "https://github.com/bhumisurya/Weather-Prediction-Using-Machine-Learning",
+    githubUrl: "https://github.com/bhumisurya/-Weather-Prediction-ML",
     architectureDiagram: {
       type: "weather",
       steps: [
